@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EducationTech</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- navigation  -->
+    <nav>
+      <img src="logo.png" alt="" />
+      <div class="navigation">
+        <ul>
+          <i id="menu-close" class="fas fa-times"></i>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+        
+          <li><a href="courses.html">Courses</a></li>
+           <li><a href="blog.html">Blogs</a></li>
+          <li><a class="active" href="contact.html">Contact</a></li>
+        </ul>
+        <img id="menu-btn" src="menu.png" alt="" />
+      </div>
+    </nav>
+    <section id="contact-title">
+      <h2>Contact Us</h2>
+      <h6>We're Here to Help!</h6>
+      <p>Have questions or need assistance? Our team is ready and eager to provide you with the support you need. Whether you’re looking for more information about our services or have a specific inquiry, we’re just a message or call away.</p>
+      
+      <div class="btn">
+        <a class="blue" href="index.html">Home</a>
+        <a class="yellow" href="courses.html">Courses</a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="getin">
+    <h2>Get in touch</h2>
+    <p>Looking for help?Fill the form and start a new adventure</p>
+    <div class="getin-details">
+      <h3>Headquaters</h3>
+      <div>
+        <i class="fa fa-home get"></i>
+        <p>744 New York Ave, Brookly, Kings, New York 10224</p>
+      </div>
+      <h3>Phones</h3>
+      <div>
+        <i class="fa fa-phone-alt get"></i>
+        <p>(+642) 245 356 432 <br>
+          (+420) 336 476 865
+        </p>
+      </div>
+      <h3>Supports</h3>
+      <div>
+        <i class="fa-solid fa-folder-open get"></i>
+        <p>eduacationtech@support.com <br>help@educa.com</p>
+      </div>
+      <h3>Follow Us</h3>
+      <div class="pro-links">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-linkedin-in"></i>
+          </div>
+    </div>
+      </div>
+      <div class="form">
+        <h4>Let's Connect</h4>
+        <p>We’d Love to Hear from You!</p>
+        <div class="form-row">
+          <input type="text" id="name" placeholder="Your Name">
+          <input type="text" id="email" placeholder="Your Email">
+        </div>
+        <div class="form-col">
+          <input type="text" id="subject" placeholder="Subject">
+        </div>
+        <div class="form-col">
+          <textarea name="" id="text" cols="30" placeholder="How can we help?"></textarea>
+        </div>
+        <div class="form-col">
+          <button type="submit">Send Message</button>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+  <!-- footer  -->
+    <footer>
+      <div class="footer-col">
+        <h3>Top Products</h3>
+        <li>Manage Reputation</li>
+        <li>Power Tools</li>
+        <li>Manage Website</li>
+        <li>Marketing Service</li>
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </div>
+      <div class="footer-col">
+        <h3>Service</h3>
+        <li>Mobile Application Development</li>
+        <li>Website Devlopment</li>
+        <li>Software Solution</li>
+        <li></li>
+      </div>
+      <div class="footer-col">
+        <h3>Resources</h3>
+        <li>Guides</li>
+        <li>Research</li>
+        <li>Experts</li>
+        <li>Marketing Service</li>
+      </div>
+
+      <div class="footer-col">
+        <h3>Newsletter</h3>
+        <p>You can trust us.We only send promo offers</p>
+        <div class="subscribe">
+          <input type="text" placeholder="Your Email Address" />
+          <a href="#" class="yellow">SUBSCRIBE</a>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>
+          Copyrght © 2025 All rights reserved | This template is made by Tech2etc
+        </p>
+        <div class="pro-links">
+          <i class="fab fa-facebook-f"></i>
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-linkedin-in"></i>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"
+    ></script>
+    <script type="text/javascript">
+      $("#menu-btn").click(function () {
+        $("nav .navigation ul").addClass("active");
+      });
+      $("#menu-close").click(function () {
+        $("nav .navigation ul").removeClass("active");
+      });
+
+
+  //     $(".form").submit(function (e) {
+  //   e.preventDefault(); // stop form submit
+
+  //   var msg = prompt("Are you sure you want to submit? Type YES");
+
+  //   if (msg === "YES") {
+  //     alert("Form submitted successfully!");
+  //     // this.submit();  // use this if you want real submission
+  //   } else {
+  //     alert("Form submission cancelled");
+  //   }
+  // });
+
+  // $(document).ready(function(){
+  //   $('button').click(function(e){
+  //     var msg = prompt("Are you sure you want to submit? Type YES");
+  //     if(msg=="Yes"){
+  //       alert("From submitted successfully");
+  //     }else {
+  //     alert("Form submission cancelled");
+  //   }
+  //   })
+  // })
+
+  $(document).ready(function(){
+     $('button').click(function(e){
+    e.preventDefault();
+
+    if ($("#name").val() == "") {
+      alert("Please enter your name");
+      $("#name").focus();
+      return false;
+    }
+
+    if($("#email").val()==""){
+      alert("Please enter your Email");
+      $("#email").focus();
+      return false;
+    }
+
+    if($("#subject").val()==""){
+      alert("Please enter your Subject");
+      $("#subject").focus();
+      return false;
+    }
+    if($("#text").val()==""){
+      alert("Please enter your Need");
+      $("#text").focus();
+      return false;
+    }
+    alert("Form submitted successfully!");
+    this.submit();
+})
+   })
+    </script>
+  </body>
+</html>
+
+</body>
+</html>
